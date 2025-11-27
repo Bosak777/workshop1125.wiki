@@ -1,1 +1,0 @@
-[text](https://www.figma.com/board/uiVdoyShQ2MBch4TChbOC7/%E7%84%A1%E9%A1%8C?node-id=1-2&t=tld6yq2eZQCqAntm-0)
